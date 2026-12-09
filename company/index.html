@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>得力光電 LED 互動電子型錄</title>
 <meta name="description" content="得力光電科技 LED 顯示方案：電視牆、透明屏、玻璃膜、格柵屏、球型屏、圓環屏、電視牆租賃。工廠直營 · 台灣組裝 · 二十年經驗工程團隊。">
-<meta property="og:title" content="得力光電 LED 互動電子型錄"><meta property="og:image" content="assets/img/0168.jpg">
+<meta property="og:title" content="得力光電 LED 互動電子型錄"><meta property="og:image" content="https://ireneyang719-web.github.io/deli-edm/company/assets/deli-line-dm-cover.webp">
 <meta name="theme-color" content="#111111">
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -101,6 +101,15 @@ button{font:inherit;border:0;background:none;color:inherit;cursor:pointer}
 @media(min-width:760px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.tile-body{padding:13px 14px 15px}.tile-meta{font-size:10px}}
 @media(max-width:759px){.catalog-grid{grid-template-columns:minmax(0,1fr);padding-bottom:22px}.chapter-cover .catalog-grid{padding-top:16px}.cover-copy{border-right:1px solid var(--rule);border-bottom:0}.cover-photo{min-height:0;aspect-ratio:1.44}.cover-copy p{margin-top:9px}.catalog-actions{margin-top:17px}.cover .top span{font-size:8px;letter-spacing:.08em}.cover-credit{padding:8px 10px;font-size:9px;gap:4px 8px}.cover-credit span:last-child{font-size:11px}.tile-body{padding-inline:9px}}
 @media(prefers-reduced-motion:reduce){.tile,.tile img{transition:none}.tile:hover,.tile:hover img{transform:none}}
+/* Company catalogue uses DELI's published official LINE cover. */
+.dm-masthead{width:min(100%,1336px);margin:0 auto;padding:0 clamp(16px,4vw,48px) 30px}
+.dm-visual{margin:0;background:#211d16;display:grid;place-items:center;min-width:0}
+.dm-visual img{width:100%;height:auto;display:block}
+.dm-copy{padding:clamp(15px,3vw,33px);border:1px solid var(--rule);border-top:0;display:flex;gap:14px 24px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.dm-copy h1{font:600 clamp(25px,4vw,54px)/1.24 var(--serif);margin:6px 0 8px;letter-spacing:.02em}
+.dm-copy p{color:var(--muted);font-size:clamp(12px,1.1vw,15px)}
+.dm-copy .catalog-actions{margin:0}
+@media(max-width:759px){.dm-masthead{padding-bottom:18px}}
 /* sticky chips */
 .chips{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #eee;display:flex;gap:8px;overflow-x:auto;padding:10px 14px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
@@ -297,18 +306,14 @@ button{font:inherit;border:0;background:none;color:inherit;cursor:pointer}
 <body>
 <header class="cover">
  <div class="top"><img src="assets/logo.png" alt="DELI 得力光電"><span>LED DISPLAY · E-CATALOG</span></div>
- <div class="catalog-grid">
-  <div class="cover-copy">
-   <div class="cover-index">得力光電科技</div>
-   <div class="cover-kicker">DELI LED TECHNOLOGY</div>
-   <h1>LED 顯示<br>案例型錄</h1>
-   <p>工廠直營 · 台灣組裝 · 二十年經驗工程團隊</p>
+ <div class="dm-masthead">
+  <figure class="dm-visual">
+   <img src="assets/deli-line-dm-cover.webp" alt="得力光電官方 LINE 封面：晶綺盛宴舞台，中央電視牆顯示山湖風景" width="1600" height="1020" fetchpriority="high">
+  </figure>
+  <div class="dm-copy">
+   <div><div class="cover-index">得力光電科技</div><h1>LED 顯示案例型錄</h1><p>工廠直營 · 台灣組裝 · 二十年經驗工程團隊</p></div>
    <div class="catalog-actions"><a href="#pick">瀏覽場域與產品 <span aria-hidden="true">↓</span></a><a href="https://line.me/R/ti/p/@wxm9882r" target="_blank" rel="noopener">LINE 諮詢 <span aria-hidden="true">↗</span></a></div>
   </div>
-  <figure class="cover-visual">
-   <div class="cover-photo" style="--focus:56% 50%"><img src="assets/img/0168.jpg" alt="得力光電室內 LED 電視牆實拍" fetchpriority="high" width="1600" height="792"></div>
-   <figcaption class="cover-credit"><span>DELI PROJECTS</span><span>室內電視牆實績</span></figcaption>
-  </figure>
  </div>
 </header>
 <div class="stats" id="stats"></div>
